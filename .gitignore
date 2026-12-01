@@ -1,0 +1,23 @@
+# Local app state and generated media
+backend/.env
+backend/lumen.db
+backend/*.db
+backend/generated_audio/
+backend/generated_videos/
+backend/uploads/
+# Downloaded upstream TTS service (kept out of project archives / source control)
+tools/kokoro-fastapi/
+
+# Python virtual environments
+.venv/
+venv/
+backend/.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment secrets
+.env
+.env.*
+!.env.example
